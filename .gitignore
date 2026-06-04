@@ -1,0 +1,51 @@
+# macOS / Windows system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors and local tooling
+.idea/
+.vscode/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+
+# Node / frontend
+node_modules/
+dist/
+build/
+.vite/
+
+# Rust / Tauri
+target/
+**/target/
+**/gen/schemas/
+
+# Tauri bundles and generated installers
+**/src-tauri/target/
+**/src-tauri/gen/schemas/
+
+# Go build/test outputs
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.out
+
+# Temporary app/test files
+filetransfer-test-*/
+*.part
